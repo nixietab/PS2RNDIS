@@ -1,0 +1,20 @@
+# Build output
+/build/
+
+# Local PS2SDK source checkout (used to build libps2ip.a)
+/ps2sdk/
+
+# Compiled objects and binaries
+*.o
+*.a
+*.elf
+*.irx
+
+# Generated IRX C arrays (usbdump_irx.c is checked in)
+/src/ee/usbd_irx.c
+/src/ee/netman_irx.c
+/src/ee/usbrndis_irx.c
+
+# PS2SDK build directories
+/src/iop/obj/
+/src/rndis/obj/
